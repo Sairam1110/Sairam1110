@@ -1,16 +1,39 @@
-## Hi there 👋
+<div align="center">
 
-<!--
-**Sairam1110/Sairam1110** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# Hi, I'm Sairam 👋
 
-Here are some ideas to get you started:
+**Electrical & Electronics Engineering (EEE) · Software Developer · AI Agent Builder**
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Bridging hardware/systems thinking from EEE with clean software engineering, local AI pipelines, and autonomous tools.
+
+</div>
+
+---
+
+### 🚀 Current Focus
+- **🤖 Jarvis Project** — Designing and building a personal AI assistant with voice, tool use, and workflow automation
+- **🧠 AI Agents & Media Pipelines** — Experimenting with local LLMs, speech/video analysis, and developer automation
+- **⚙️ Software Engineering** — Writing clean, modular code in Python and Java
+
+---
+
+### 🛠️ Tech Stack
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+
+- **Languages:** Python, Java
+- **AI & Automation:** AI Agents, Local LLMs, Prompt & Tool Orchestration
+- **Domain:** Electrical & Electronics Engineering (EEE), Systems & Problem Solving
+
+---
+
+### 📌 Featured Work
+> 🚧 **Rebuilding from scratch** — flagship repositories (starting with **Jarvis**) are on the way.
+
+---
+
+### 📫 Connect
+- **GitHub:** [@Sairam1110](https://github.com/Sairam1110)
